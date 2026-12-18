@@ -1,4 +1,4 @@
-### Hi, I'm Rifky Firdaus
+### Hi, I'm Rifky Firdaus.
 
 Designing minimal things that actually work — from clean interfaces to live digital products.
 
